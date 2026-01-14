@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098760726372",
+    "project_id": "burc-mizac-analizoru",
+    "storage_bucket": "burc-mizac-analizoru.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098760726372:android:647a7d9dc0fa1abfd3bc71",
+        "android_client_info": {
+          "package_name": "com.example.burc_mizac_analizoru"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRzVr2F0aqjoXIX0NA_Um2ppXihSNjzWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

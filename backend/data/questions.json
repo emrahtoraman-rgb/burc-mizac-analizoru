@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Q001",
+    "text": "Konuşurken ellerinizi çok kullanır mısınız?",
+    "pos_tags": ["Ikizler", "Koc"],
+    "neg_tags": ["Yengec"],
+    "weight": 1,
+    "type": "fiziksel"
+  },
+  {
+    "id": "Q002",
+    "text": "Yalnız kalmak sizi rahatlatır mı?",
+    "pos_tags": ["Balik", "Yengec"],
+    "neg_tags": ["Aslan"],
+    "weight": 1,
+    "type": "psikolojik"
+  },
+  {
+    "id": "Q003",
+    "text": "Yeni ortamlara kolayca uyum sağlar mısınız?",
+    "pos_tags": ["Ikizler", "Terazi"],
+    "neg_tags": ["Oglak"],
+    "weight": 2,
+    "type": "sosyal"
+  }
+]
